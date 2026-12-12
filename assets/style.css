@@ -477,3 +477,24 @@ h1.split .ln-i{background:linear-gradient(180deg,#fff 35%,rgba(255,255,255,.66))
 .tags{gap:6px}
 .tag{font-size:12px;padding:4px 10px 4px 9px;gap:6px}
 .tag::before{width:5px;height:5px}
+
+/* Calmer app cards: one meta line, short text, one button + quiet links */
+.app-card{gap:16px;padding:32px}
+.app-card .meta{margin:4px 0 0;font-family:var(--font-label);font-size:13.5px;color:rgba(255,255,255,.55);letter-spacing:.01em}
+.app-card .status{display:inline-flex;align-items:center;gap:6px}
+.app-card .status::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;box-shadow:0 0 8px currentColor}
+.app-card .status.live{color:#5fe08f}
+.app-card .status.soon{color:#ffb070}
+.app-card .desc{margin:6px 0 0;font-size:16.5px;line-height:1.55;max-width:34em}
+.app-card .tags{margin:0}
+.app-card .links{align-items:center;gap:22px;margin-top:auto;padding-top:14px}
+.app-card .sub-links{display:flex;gap:18px;position:relative;z-index:2}
+.app-card .sub-links a{font-family:var(--font-label);font-size:14.5px;font-weight:500;color:rgba(255,255,255,.62)}
+.app-card .sub-links a:hover{color:#fff;text-decoration:none}
+.app-card .meta{display:flex;flex-wrap:wrap;align-items:center;row-gap:4px}
+.app-card .meta>span{font-size:inherit;font-weight:500}
+.app-card .meta>span+span::before{content:"·";margin:0 8px;color:rgba(255,255,255,.35);box-shadow:none;width:auto;height:auto;background:none;border-radius:0}
+.app-card .meta>.status::before{content:"";margin:0 6px 0 14px;width:6px;height:6px;border-radius:50%;background:currentColor;box-shadow:0 0 8px currentColor}
+@media (max-width:520px){.app-card .meta>.status{flex-basis:100%}.app-card .meta>.status::before{margin-left:0}}
+.app-card .meta>.status.live::before{background:#5fe08f;box-shadow:0 0 8px #5fe08f}
+.app-card .meta>.status.soon::before{background:#ffb070;box-shadow:0 0 8px #ffb070}
