@@ -498,3 +498,7 @@ h1.split .ln-i{background:linear-gradient(180deg,#fff 35%,rgba(255,255,255,.66))
 @media (max-width:520px){.app-card .meta>.status{flex-basis:100%}.app-card .meta>.status::before{margin-left:0}}
 .app-card .meta>.status.live::before{background:#5fe08f;box-shadow:0 0 8px #5fe08f}
 .app-card .meta>.status.soon::before{background:#ffb070;box-shadow:0 0 8px #ffb070}
+
+/* Short pages (support, imprint): no full-screen hero, content starts right below */
+.hero.hero-compact{min-height:0;display:block;padding:clamp(48px,9svh,88px) 0 clamp(28px,5svh,48px)}
+.hero.hero-compact h1{font-size:clamp(40px,min(7vw,9svh),72px)}
