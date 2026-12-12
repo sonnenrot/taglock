@@ -1,105 +1,155 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TagLock – Support and Privacy</title>
-<style>
-:root{color-scheme:light dark;--bg:#f5f5f7;--card:#fff;--text:#1d1d1f;--muted:#6e6e73;--accent:#6a4fd8}
-@media (prefers-color-scheme:dark){:root{--bg:#000;--card:#1c1c1e;--text:#f5f5f7;--muted:#98989d;--accent:#9d87ff}}
-*{box-sizing:border-box}
-body{margin:0;font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",sans-serif;background:var(--bg);color:var(--text)}
-main{max-width:720px;margin:0 auto;padding:48px 20px 80px}
-header{font-weight:700;font-size:22px;margin-bottom:24px}
-h1{font-size:34px;line-height:1.15;margin:0 0 8px;letter-spacing:-0.02em}
-h2{font-size:21px;margin:36px 0 8px}
-h3{font-size:19px;margin:28px 0 8px}
-.muted{color:var(--muted)}
-.card{background:var(--card);border-radius:18px;padding:20px 24px;margin:16px 0}
-a{color:var(--accent)}
-nav{display:flex;gap:20px;font-size:15px;margin:0 0 8px}
-section{margin-top:64px}
-html{scroll-padding-top:24px}
-</style></head>
-<body><main>
-<header>TagLock</header>
-<nav><a href="#support">Support</a><a href="#privacy">Privacy Policy</a></nav>
-<h1>Lock apps. Unlock with NFC.</h1>
-<p class="muted">TagLock blocks distracting apps and only releases them when you hold your iPhone to your own NFC tag. Every minute of focus grows your own galaxy.</p>
-<div class="card">
-<h2>How it works</h2>
-<ol>
-<li>Register an NFC tag. Any tag works.</li>
-<li>Start a focus session or schedule a routine.</li>
-<li>Scan your tag to unlock.</li>
-</ol>
-</div>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PIC Industries – Apps for iPhone and Mac</title>
+<meta name="description" content="PIC Industries is a small app studio from Vienna. Home of TagLock for iPhone and Belego for Mac.">
+<meta name="theme-color" content="#07070b">
+<link rel="icon" href="assets/peach.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script>
+  // Old links from the TagLock-only site keep working.
+  (function () {
+    var h = location.hash.toLowerCase();
+    if (h === '#privacy' || h === '#datenschutz') location.replace('taglock/' + (location.protocol === 'file:' ? 'index.html' : '') + '#privacy');
+    else if (h === '#support') location.replace('support/' + (location.protocol === 'file:' ? 'index.html' : ''));
+  })();
+</script>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
 
-<section>
-<h1 id="support">Support</h1>
-<p class="muted">Questions, problems or ideas? Write to office.peachindustries@gmail.com. We usually reply within 2 days.</p>
-<h3>Frequently asked questions</h3>
-<div class="card">
-<p><b>Which NFC tags work?</b><br>Almost all of them: NTAG213/215/216 stickers, key fobs and many access or transit cards. TagLock reads the chip's built-in ID, so the tag doesn't need to be written to.</p>
-<p><b>Which iPhone do I need?</b><br>iPhone XS or newer with iOS 17 or later.</p>
-<p><b>I lost my tag. What now?</b><br>On the Focus screen, tap <b>•••</b> in the top right, then <b>Notfall-Entsperrung</b> (emergency unlock). You have three of them. After that you can register a new tag.</p>
-<p><b>Why can't I register a new tag during a block?</b><br>Otherwise anyone could free themselves with any card from their wallet. New tags can be added as soon as nothing is blocked.</p>
-<p><b>Why can't I delete TagLock during a block?</b><br>That's intentional: while a block is active, iOS prevents apps from being deleted. It works again once you unlock.</p>
-<p><b>Why am I not getting stardust?</b><br>Stardust is earned for blocks of at least 3 apps or one category (at most 12 exceptions with "everything except …"), up to 12 hours per day. Changing the clock or bypassing a block doesn't count.</p>
-<p><b>The block isn't working.</b><br>Check Settings → Screen Time to make sure TagLock has access, then open TagLock once. If that doesn't help, restart your iPhone.</p>
-<p><b>How do I delete my friends profile?</b><br>Go to the <b>Freunde</b> (Friends) tab → your profile → <b>Profil und alle Daten löschen</b> (delete profile and all data). Your profile and connections are removed from iCloud.</p>
-</div>
-</section>
+<header class="nav">
+  <div class="nav-inner glass">
+    <a class="brand" href="./"><img class="brand-logo" src="assets/logo-dark.svg" alt="PIC Industries"></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#apps">Apps</a>
+      <a href="#about" class="hide-sm">About</a>
+      <a href="support/">Support</a>
+    </nav>
+  </div>
+</header>
 
-<section>
-<span id="datenschutz"></span><h1 id="privacy">Privacy Policy</h1>
-<p class="muted">Last updated: December 2026</p>
-<h3>In short</h3>
-<div class="card"><p>TagLock shows no ads, uses no analytics or tracking services and sells no data. Which apps you use is known only to your iPhone. Data leaves your device only if you use the optional Friends feature, and then through your own iCloud.</p></div>
+<main>
+  <section class="hero-studio">
+    <div class="wrap">
+      <span class="chip">App studio · Vienna</span>
+      <h1>Focused software<br>for <span class="grad-text">iPhone and Mac.</span></h1>
+      <p class="lead">Small, privacy-first apps that do one thing really well.</p>
+      <div class="btns">
+        <a class="btn light" href="#apps">Explore our apps</a>
+        <a class="btn" href="support/">Contact</a>
+      </div>
+    </div>
+    <div class="app-chips">
+      <a href="taglock/"><img src="assets/images/taglock/icon.png" alt="">TagLock <small>iPhone</small></a>
+      <a href="belego/"><img class="mac" src="assets/images/belego/icon.png" alt="">Belego <small>Mac</small></a>
+    </div>
+  </section>
 
-<h3>1. Controller</h3>
-<p>Lorenz Hornykewycz, Vienna, Austria<br>Email: office.peachindustries@gmail.com</p>
+  <section id="apps">
+    <div class="wrap">
+      <div class="center">
+        <span class="eyebrow">Our apps</span>
+        <h2>Everything we make, in one place.</h2>
+      </div>
+      <div class="grid grid-2" style="margin-top:40px">
 
-<h3>2. Data that stays on your iPhone</h3>
-<ul>
-<li><b>Screen Time:</b> To block apps, TagLock uses Apple's Screen Time API (Family Controls). TagLock only receives the apps and websites you select or use as encrypted identifiers from iOS; they never leave the device.</li>
-<li><b>NFC tags:</b> The chip ID of your registered tags is stored locally so it can be recognized when you unlock.</li>
-<li><b>Focus history, routines, statistics and galaxy</b> are stored locally in the app.</li>
-<li><b>Emergency counter:</b> The number of emergency unlocks used is stored in your iPhone's keychain.</li>
-</ul>
+        <article class="app-card glass tilt theme-taglock">
+          <div class="top">
+            <div class="icon"><img src="assets/images/taglock/icon.png" alt="TagLock app icon"></div>
+            <div>
+              <h3>TagLock</h3>
+              <span class="pill">iPhone</span><span class="pill">Free</span><span class="pill">Coming soon</span>
+            </div>
+          </div>
+          <div class="tags"><span class="tag">Productivity</span><span class="tag">Gamified focus</span></div>
+          <p class="muted">Blocks distracting apps on your iPhone, and the only way to unlock them is to tap your phone on your own NFC tag. Every minute of focus grows your own galaxy.</p>
+          <div class="links">
+            <a class="btn primary stretched" href="taglock/">Learn more</a>
+            <a class="btn" href="taglock/#support">Support</a>
+            <a class="btn" href="taglock/#privacy">Privacy</a>
+          </div>
+        </article>
 
-<h3>3. Sync with your Mac (optional)</h3>
-<p>If you use TagLock for Mac, the block status (active blocks, routine times) is synced between your own devices through your private iCloud storage (iCloud Key-Value Storage). Only you have access to it.</p>
+        <article class="app-card glass tilt theme-belego">
+          <div class="top">
+            <div class="icon mac"><img src="assets/images/belego/icon.png" alt="Belego app icon"></div>
+            <div>
+              <h3>Belego</h3>
+              <span class="pill">Mac</span><span class="pill">Free</span><span class="pill live">On the Mac App Store</span>
+            </div>
+          </div>
+          <div class="tags"><span class="tag">Finance</span><span class="tag">Bill splitting</span><span class="tag">Groups</span><span class="tag">CSV import</span><span class="tag">Financial overview</span></div>
+          <p class="muted">Sharing costs is easy, doing the maths isn't. Import your bank statement and get a finished PDF invoice in one click, or invite friends to a group and see who owes whom.</p>
+          <div class="links">
+            <a class="btn primary stretched" href="belego/">Learn more</a>
+            <a class="btn" href="https://apps.apple.com/at/app/belego/id6788082222?mt=12">Mac App Store</a>
+            <a class="btn" href="belego/#support">Support</a>
+          </div>
+        </article>
 
-<h3>4. Friends feature (optional)</h3>
-<p>Only if you create a profile in the Friends tab, TagLock stores the following in Apple's CloudKit (public database of the TagLock container):</p>
-<ul>
-<li>the display name and avatar you choose,</li>
-<li>a random friend code,</li>
-<li>focus hours this week, streak, number of stars, planets in your galaxy, clean nights and daily goals reached,</li>
-<li>optionally, whether you are currently focusing (can be turned off),</li>
-<li>connections to friends you added by code, and reports if you report a profile.</li>
-</ul>
-<p>This data is visible to people who know your code. CloudKit links entries to your anonymous iCloud user ID. The legal basis is your consent (Art. 6(1)(a) GDPR), which you can withdraw at any time: Friends tab → your profile → <b>Profil und alle Daten löschen</b> removes your profile and connections.</p>
-<p>iCloud/CloudKit is provided by Apple Distribution International Ltd., Hollyhill Industrial Estate, Cork, Ireland. <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a> applies.</p>
+      </div>
+    </div>
+  </section>
 
-<h3>5. Time check</h3>
-<p>So that focus time can't be gained by changing the clock, TagLock occasionally requests the current time from an Apple server (www.apple.com). For technical reasons your IP address is sent to Apple; no other data is sent. Legal basis: legitimate interest in a fair reward feature (Art. 6(1)(f) GDPR).</p>
+  <section id="about">
+    <div class="wrap">
+      <div class="center">
+        <span class="eyebrow">How we build</span>
+        <h2>Simple, honest software.</h2>
+      </div>
+      <div class="grid grid-3" style="margin-top:40px">
+        <div class="glass card tilt">
+          <div class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+          <h3>Your data stays with you</h3>
+          <p class="muted">Our apps keep your data on your own device. No accounts to create, nothing to sell.</p>
+        </div>
+        <div class="glass card tilt">
+          <div class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h3>One job, done well</h3>
+          <p class="muted">Each app solves one real problem we had ourselves, and tries to stay out of your way.</p>
+        </div>
+        <div class="glass card tilt">
+          <div class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.35-7-10a4 4 0 0 1 7-2.65A4 4 0 0 1 19 11c0 5.65-7 10-7 10z"/></svg></div>
+          <h3>Made in Vienna</h3>
+          <p class="muted">PIC Industries is a two-person project. When you write to us, one of us writes back.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<h3>6. Notifications</h3>
-<p>Reminders and notices are scheduled locally on your iPhone. No third-party push servers are used.</p>
+  <section id="help">
+    <div class="wrap narrow">
+      <div class="glass strong card center tilt" style="padding:44px 28px">
+        <span class="eyebrow">Help &amp; legal</span>
+        <h2>Need a hand?</h2>
+        <p class="lead">Questions, problems or ideas? Write to <a href="mailto:office.peachindustries@gmail.com">office.peachindustries@gmail.com</a>. We usually reply within 2 days.</p>
+        <div class="btns">
+          <a class="btn primary" href="support/" id="support">Support centre</a>
+          <a class="btn" href="taglock/#privacy" id="privacy">TagLock privacy</a>
+          <a class="btn" href="belego/#privacy" id="datenschutz">Belego privacy</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
 
-<h3>7. Retention</h3>
-<p>Local data remains until you delete the app (the emergency counter stays in the keychain). History is automatically trimmed after 60 days. Friends data remains until you delete your profile.</p>
-
-<h3>8. Your rights</h3>
-<p>You have the right to access, rectification, erasure, restriction of processing, data portability and objection, and the right to lodge a complaint with a data protection authority (in Austria: Datenschutzbehörde). To exercise your rights, write to office.peachindustries@gmail.com.</p>
-
-<h3>9. Children</h3>
-<p>TagLock is suitable for all ages and does not knowingly collect data from children. The Friends feature is optional.</p>
-
-<h3>10. Changes</h3>
-<p>If the app changes, we will update this policy. The version published here applies.</p>
-</section>
-
-<section>
-<p class="muted">Website owner: Lorenz Hornykewycz, Vienna, Austria. Purpose: information about the TagLock app.</p>
-</section>
-</main></body></html>
+<footer>
+  <div class="wrap">
+    <div class="foot glass">
+      <span>© 2026 Lorenz Hornykewycz · PIC Industries · Vienna, Austria</span>
+      <nav aria-label="Footer">
+        <a href="taglock/">TagLock</a>
+        <a href="belego/">Belego</a>
+        <a href="support/">Support</a>
+        <a href="imprint/">Imprint</a>
+        <a href="mailto:office.peachindustries@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
