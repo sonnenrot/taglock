@@ -502,3 +502,7 @@ h1.split .ln-i{background:linear-gradient(180deg,#fff 35%,rgba(255,255,255,.66))
 /* Short pages (support, imprint): no full-screen hero, content starts right below */
 .hero.hero-compact{min-height:0;display:block;padding:clamp(48px,9svh,88px) 0 clamp(28px,5svh,48px)}
 .hero.hero-compact h1{font-size:clamp(40px,min(7vw,9svh),72px)}
+
+/* iPhone Safari: let the background run underneath the floating toolbar (no black strip at the bottom) */
+.bg,body::before{inset:auto;top:0;left:0;right:0;height:calc(100vh + 160px);height:calc(100lvh + 160px)}
+html{background:#0c0a1c}
