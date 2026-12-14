@@ -465,3 +465,44 @@ h1.split .ln-i{background:linear-gradient(180deg,#fff 35%,rgba(255,255,255,.66))
 @media (prefers-reduced-motion:reduce){
   .grad-text,.chip::before{animation:none}
 }
+
+/* Feature tags: glossy but clearly not buttons — tinted glass, glowing dot, lighter text */
+.tags{gap:7px}
+.tag{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:500;letter-spacing:.02em;padding:5px 12px 5px 10px;
+  color:color-mix(in srgb,var(--accent-2) 55%,#fff);
+  background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,255,255,.02)),color-mix(in srgb,var(--accent) 16%,transparent);
+  border:1px solid color-mix(in srgb,var(--accent-2) 38%,transparent);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.14);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent-2);box-shadow:0 0 8px var(--accent-2)}
+.tags{gap:6px}
+.tag{font-size:12px;padding:4px 10px 4px 9px;gap:6px}
+.tag::before{width:5px;height:5px}
+
+/* Calmer app cards: one meta line, short text, one button + quiet links */
+.app-card{gap:16px;padding:32px}
+.app-card .meta{margin:4px 0 0;font-family:var(--font-label);font-size:13.5px;color:rgba(255,255,255,.55);letter-spacing:.01em}
+.app-card .status{display:inline-flex;align-items:center;gap:6px}
+.app-card .status::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;box-shadow:0 0 8px currentColor}
+.app-card .status.live{color:#5fe08f}
+.app-card .status.soon{color:#ffb070}
+.app-card .desc{margin:6px 0 0;font-size:16.5px;line-height:1.55;max-width:34em}
+.app-card .tags{margin:0}
+.app-card .links{align-items:center;gap:22px;margin-top:auto;padding-top:14px}
+.app-card .sub-links{display:flex;gap:18px;position:relative;z-index:2}
+.app-card .sub-links a{font-family:var(--font-label);font-size:14.5px;font-weight:500;color:rgba(255,255,255,.62)}
+.app-card .sub-links a:hover{color:#fff;text-decoration:none}
+.app-card .meta{display:flex;flex-wrap:wrap;align-items:center;row-gap:4px}
+.app-card .meta>span{font-size:inherit;font-weight:500}
+.app-card .meta>span+span::before{content:"·";margin:0 8px;color:rgba(255,255,255,.35);box-shadow:none;width:auto;height:auto;background:none;border-radius:0}
+.app-card .meta>.status::before{content:"";margin:0 6px 0 14px;width:6px;height:6px;border-radius:50%;background:currentColor;box-shadow:0 0 8px currentColor}
+@media (max-width:520px){.app-card .meta>.status{flex-basis:100%}.app-card .meta>.status::before{margin-left:0}}
+.app-card .meta>.status.live::before{background:#5fe08f;box-shadow:0 0 8px #5fe08f}
+.app-card .meta>.status.soon::before{background:#ffb070;box-shadow:0 0 8px #ffb070}
+
+/* Short pages (support, imprint): no full-screen hero, content starts right below */
+.hero.hero-compact{min-height:0;display:block;padding:clamp(48px,9svh,88px) 0 clamp(28px,5svh,48px)}
+.hero.hero-compact h1{font-size:clamp(40px,min(7vw,9svh),72px)}
+
+/* iPhone Safari: let the background run underneath the floating toolbar (no black strip at the bottom) */
+.bg,body::before{inset:auto;top:0;left:0;right:0;height:calc(100vh + 160px);height:calc(100lvh + 160px)}
+html{background:#0c0a1c}
