@@ -506,3 +506,4 @@ h1.split .ln-i{background:linear-gradient(180deg,#fff 35%,rgba(255,255,255,.66))
 /* iPhone Safari: let the background run underneath the floating toolbar (no black strip at the bottom) */
 .bg,body::before{inset:auto;top:0;left:0;right:0;height:calc(100vh + 160px);height:calc(100lvh + 160px)}
 html{background:#0c0a1c}
+body{background:transparent}
