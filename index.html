@@ -3,151 +3,104 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>PIC Industries – Apps for iPhone and Mac</title>
-<meta name="description" content="PIC Industries is a small app studio from Vienna. Home of TagLock for iPhone and Belego for Mac.">
-<meta name="theme-color" content="#07070b">
+<title>PIC Industries – Small apps for iPhone and Mac</title>
+<meta name="description" content="PIC Industries is a two-person app studio in Vienna. We make TagLock for iPhone and Belego for Mac: no accounts, no ads, no tracking.">
+<meta name="theme-color" content="#07070A">
 <link rel="icon" href="assets/peach.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/pic.css">
+</head>
 <script>
-  // Old links from the TagLock-only site keep working.
   (function () {
     var h = location.hash.toLowerCase();
     if (h === '#privacy' || h === '#datenschutz') location.replace('taglock/' + (location.protocol === 'file:' ? 'index.html' : '') + '#privacy');
     else if (h === '#support') location.replace('support/' + (location.protocol === 'file:' ? 'index.html' : ''));
   })();
 </script>
-</head>
 <body>
-<div class="bg" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-
+<a class="skip" href="#main">Skip to content</a>
+<div class="ambient" aria-hidden="true"></div><div class="noise" aria-hidden="true"></div>
 <header class="nav">
-  <div class="nav-inner glass">
-    <a class="brand" href="./"><img class="brand-logo" src="assets/logo-dark.svg" alt="PIC Industries"></a>
-    <nav class="nav-links" aria-label="Main">
-      <a href="#apps">Apps</a>
-      <a href="#about" class="hide-sm">About</a>
-      <a href="support/">Support</a>
-    </nav>
+  <div class="wrap nav-inner">
+    <a class="brand" href="./"><img src="assets/logo-dark.svg" alt="PIC Industries" width="96" height="30"></a>
+    <nav class="nav-links" aria-label="Main"><a href="#apps">Apps</a><a href="#principles" class="hide-sm">How we work</a><a href="support/">Support</a></nav>
   </div>
+  <div class="progress" aria-hidden="true"></div>
 </header>
-
-<main>
-  <section class="hero-studio">
-    <div class="wrap">
-      <span class="chip">App studio · Vienna</span>
-      <h1>Focused software<br>for <span class="grad-text">iPhone and Mac.</span></h1>
-      <p class="lead">Small, privacy-first apps that do one thing really well.</p>
-      <div class="btns">
-        <a class="btn light" href="#apps">Explore our apps</a>
-        <a class="btn" href="support/">Contact</a>
-      </div>
-    </div>
-    <div class="app-chips">
-      <a href="taglock/"><img src="assets/images/taglock/icon.png" alt="">TagLock <small>iPhone</small></a>
-      <a href="belego/"><img class="mac" src="assets/images/belego/icon.png" alt="">Belego <small>Mac</small></a>
-    </div>
-  </section>
-
-  <section id="apps">
-    <div class="wrap">
-      <div class="center">
-        <span class="eyebrow">Our apps</span>
-        <h2>Everything we make, in one place.</h2>
-      </div>
-      <div class="grid grid-2" style="margin-top:40px">
-
-        <article class="app-card glass tilt theme-taglock">
-          <div class="top">
-            <div class="icon"><img src="assets/images/taglock/icon.png" alt="TagLock app icon"></div>
-            <div>
-              <h3>TagLock</h3>
-              <p class="meta"><span>iPhone</span><span>Free</span><span class="status soon">Coming soon</span></p>
-            </div>
-          </div>
-          <p class="muted desc">Blocks distracting apps until you tap your own NFC tag. Every focus minute grows your galaxy.</p>
-          <div class="tags"><span class="tag">Productivity</span><span class="tag">Gamified focus</span></div>
-          <div class="links">
-            <a class="btn primary stretched" href="taglock/">Learn more</a>
-            <span class="sub-links"><a href="taglock/#support">Support</a><a href="taglock/#privacy">Privacy</a></span>
-          </div>
-        </article>
-
-        <article class="app-card glass tilt theme-belego">
-          <div class="top">
-            <div class="icon mac"><img src="assets/images/belego/icon.png" alt="Belego app icon"></div>
-            <div>
-              <h3>Belego</h3>
-              <p class="meta"><span>Mac</span><span>Free</span><span class="status live">On the Mac App Store</span></p>
-            </div>
-          </div>
-          <p class="muted desc">Import a bank statement, split costs fairly and get a finished invoice in one click.</p>
-          <div class="tags"><span class="tag">Finance</span><span class="tag">Bill splitting</span><span class="tag">CSV import</span><span class="tag">Financial overview</span></div>
-          <div class="links">
-            <a class="btn primary stretched" href="belego/">Learn more</a>
-            <span class="sub-links"><a href="https://apps.apple.com/at/app/belego/id6788082222?mt=12">Mac App Store</a><a href="belego/#support">Support</a></span>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <section id="about">
-    <div class="wrap">
-      <div class="center">
-        <span class="eyebrow">How we build</span>
-        <h2>Simple, honest software.</h2>
-      </div>
-      <div class="grid grid-3" style="margin-top:40px">
-        <div class="glass card tilt">
-          <div class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
-          <h3>Your data stays with you</h3>
-          <p class="muted">Our apps keep your data on your own device. No accounts to create, nothing to sell.</p>
-        </div>
-        <div class="glass card tilt">
-          <div class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg></div>
-          <h3>One job, done well</h3>
-          <p class="muted">Each app solves one real problem we had ourselves, and tries to stay out of your way.</p>
-        </div>
-        <div class="glass card tilt">
-          <div class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.35-7-10a4 4 0 0 1 7-2.65A4 4 0 0 1 19 11c0 5.65-7 10-7 10z"/></svg></div>
-          <h3>Made in Vienna</h3>
-          <p class="muted">PIC Industries is a two-person project. When you write to us, one of us writes back.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="help">
-    <div class="wrap narrow">
-      <div class="glass strong card center tilt" style="padding:44px 28px">
-        <span class="eyebrow">Help &amp; legal</span>
-        <h2>Need a hand?</h2>
-        <p class="lead">Questions, problems or ideas? Write to <a href="mailto:office.peachindustries@gmail.com">office.peachindustries@gmail.com</a>. We usually reply within 2 days.</p>
-        <div class="btns">
-          <a class="btn primary" href="support/" id="support">Support centre</a>
-          <a class="btn" href="taglock/#privacy" id="privacy">TagLock privacy</a>
-          <a class="btn" href="belego/#privacy" id="datenschutz">Belego privacy</a>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <div class="foot glass">
-      <span>© 2026 Lorenz Hornykewycz · PIC Industries · Vienna, Austria</span>
-      <nav aria-label="Footer">
-        <a href="taglock/">TagLock</a>
-        <a href="belego/">Belego</a>
-        <a href="support/">Support</a>
-        <a href="imprint/">Imprint</a>
-        <a href="mailto:office.peachindustries@gmail.com">Contact</a>
-      </nav>
+<main id="main">
+<section class="wrap hero">
+  <div>
+    <span class="label rv">App studio · Vienna</span>
+    <h1 class="rv" style="--d:.08s">Small apps.<br><span class="dim">No noise.</span></h1>
+    <p class="lead rv" style="--d:.16s">PIC Industries is two brothers making <b>TagLock</b> for iPhone and <b>Belego</b> for Mac. Private by default: no accounts, no ads, no tracking.</p>
+    <div class="cta rv" style="--d:.24s"><a class="btn" href="#apps">See the apps <span aria-hidden="true">↓</span></a><a class="link" href="#contact">Write to us</a></div>
+    <div class="hero-apps rv" style="--d:.32s">
+      <a href="taglock/"><img src="assets/images/taglock/icon.png" alt="" width="36" height="36"><span><b>TagLock</b>iPhone · coming soon</span></a>
+      <a href="belego/"><img src="assets/images/belego/icon.png" alt="" width="36" height="36"><span><b>Belego</b>Mac · on the App Store</span></a>
     </div>
   </div>
-</footer>
-<script src="assets/site.js"></script>
+  <div class="hero-stage rig-area" data-tilt-area aria-hidden="true">
+    <div class="rig">
+      <div class="mac"><div class="bar"><i></i><i></i><i></i><span>Belego</span></div><div class="body"><div class="side"><div class="on">Shared flat</div><div>Trip to Lisbon</div><div>Personal</div></div><div class="main"><h4>March</h4><div class="row r0"><span>Groceries</span><span class="amt">€ 64.20</span><span class="who"><b class="av-a"></b><b class="av-b"></b></span></div><div class="row r1"><span>Internet</span><span class="amt">€ 39.90</span><span class="who"><b class="av-a"></b><b class="av-b"></b></span></div><div class="row r2"><span>Electricity</span><span class="amt">€ 72.00</span><span class="who"><b class="av-b"></b></span></div><div class="owe"><span>Settle up</span><strong>€ 42.50</strong></div></div></div></div>
+      <div class="phone"><div class="scr"><div class="island"></div><img src="assets/images/taglock/07.jpg" alt=""></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="apps" aria-label="Our apps">
+  <div class="wrap pin">
+    <div class="chapters">
+      <article class="chapter on theme-taglock">
+        <div class="idx"><span class="label">01 / 02</span><span class="fill"></span></div>
+        <div class="app-tag"><img src="assets/images/taglock/icon.png" alt="">TagLock <small>iPhone · coming soon</small></div>
+        <div class="kw"><span>Productivity</span><span>Gamified focus</span></div>
+        <h2>Lock apps.<br>Unlock with a tap.</h2>
+        <p>Distracting apps stay locked until you tap your phone on your own NFC tag. Put it in the kitchen and Instagram is a walk away.</p>
+        <ol class="num-list"><li>Routines that lock on their own</li><li>Focus time grows your own galaxy</li><li>Which apps you use never leaves the phone</li></ol>
+        <div class="cta"><a class="btn ghost" href="taglock/">Explore TagLock <span aria-hidden="true">→</span></a></div>
+      </article>
+      <article class="chapter theme-belego">
+        <div class="idx"><span class="label">02 / 02</span><span class="fill"></span></div>
+        <div class="app-tag"><img src="assets/images/belego/icon.png" alt="">Belego <small>Mac · free</small></div>
+        <div class="kw"><span>Finance</span><span>Bill splitting</span><span>CSV import</span><span>Financial overview</span></div>
+        <h2>Split costs.<br>Skip the maths.</h2>
+        <p>Import your bank statement, decide who shares what, and get a finished A4 invoice with a payment QR code.</p>
+        <ol class="num-list"><li>CSV import from your bank</li><li>Shared groups, end-to-end encrypted</li><li>Transactions stay on your Mac</li></ol>
+        <div class="cta"><a class="btn ghost" href="belego/">Explore Belego <span aria-hidden="true">→</span></a><a class="link" href="https://apps.apple.com/at/app/belego/id6788082222?mt=12">Mac App Store</a></div>
+      </article>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="nfc">NFC</div>
+      <div class="phone"><div class="scr"><div class="island"></div>
+        <img src="assets/images/taglock/01.jpg" alt=""><img class="off" src="assets/images/taglock/02.jpg" alt="" loading="lazy"><img class="off" src="assets/images/taglock/04.jpg" alt="" loading="lazy">
+      </div></div>
+      <div class="mac"><div class="bar"><i></i><i></i><i></i><span>Belego — Shared flat</span></div><div class="body"><div class="side"><div class="on">Shared flat</div><div>Trip to Lisbon</div><div>Personal</div><div style="margin-top:14px;opacity:.6">Import CSV…</div></div>
+        <div class="main"><h4>March · 4 transactions</h4><div class="row r0"><span>Groceries</span><span class="amt">€ 64.20</span><span class="who"><b class="av-a"></b><b class="av-b"></b></span></div><div class="row r1"><span>Internet</span><span class="amt">€ 39.90</span><span class="who"><b class="av-a"></b><b class="av-b"></b></span></div><div class="row r2"><span>Electricity</span><span class="amt">€ 72.00</span><span class="who"><b class="av-b"></b></span></div><div class="row r3"><span>Cleaning supplies</span><span class="amt">€ 18.60</span><span class="who"><b class="av-a"></b></span></div><div class="owe"><span>Who owes whom</span><strong>€ 42.50</strong></div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap sec" id="principles">
+  <div class="sec-head">
+    <h2 class="rv">Built the way<br>we'd want it.</h2>
+    <p class="rv" style="--d:.1s">We make apps for problems we had ourselves. They work without an account, keep your data on your device and never show you an ad.</p>
+  </div>
+  <div class="stats">
+    <div class="stat rv"><div class="n">0</div><div class="t">trackers or analytics</div></div>
+    <div class="stat rv" style="--d:.08s"><div class="n">0</div><div class="t">accounts to create</div></div>
+    <div class="stat rv" style="--d:.16s"><div class="n">0</div><div class="t">ads, ever</div></div>
+    <div class="stat rv" style="--d:.24s"><div class="n p">2</div><div class="t">people who answer your email</div></div>
+  </div>
+</section>
+
+<section class="wrap closing" id="contact">
+  <p class="statement" data-lit>Questions, ideas, a bug? We read everything.</p>
+  <div class="row2">
+    <a class="mail" href="mailto:office.peachindustries@gmail.com">office.peachindustries@gmail.com</a>
+    <a class="link" href="support/">Support centre →</a>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><div><span>© 2026 Lorenz Hornykewycz · PIC Industries · Vienna, Austria</span><nav aria-label="Footer"><a href="taglock/">TagLock</a><a href="belego/">Belego</a><a href="support/">Support</a><a href="imprint/">Imprint</a><a href="taglock/#privacy">TagLock privacy</a><a href="belego/#privacy">Belego privacy</a></nav></div></div></footer>
+<script src="assets/pic.js"></script>
 </body>
 </html>
