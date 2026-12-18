@@ -4,115 +4,83 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Belego – Expense settlement on your Mac</title>
-<meta name="description" content="Belego – expense settlement on your Mac. Turn your bank statement into a finished PDF invoice and share expenses in groups, end-to-end encrypted through your own iCloud. Free on the Mac App Store.">
+<meta name="description" content="Belego turns your bank statement into a finished invoice and shows who owes whom. Your transactions stay on your Mac; shared groups sync end-to-end encrypted through iCloud.">
+<meta name="theme-color" content="#07070A">
 <link rel="icon" href="../assets/images/belego/favicon.png" type="image/png">
-<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/pic.css">
+<link rel="apple-touch-icon" href="../assets/images/belego/icon.png">
 <script>if (location.hash.toLowerCase() === '#datenschutz') history.replaceState(null, '', '#privacy');</script>
 </head>
 <body class="theme-belego">
-<div class="bg" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-
+<a class="skip" href="#main">Skip to content</a>
+<div class="ambient" aria-hidden="true"></div><div class="noise" aria-hidden="true"></div>
 <header class="nav">
-  <div class="nav-inner glass">
-    <a class="brand" href="../"><img class="brand-logo" src="../assets/logo-dark.svg" alt="PIC Industries"><small class="full">/</small><span>Belego</span></a>
-    <nav class="nav-links" aria-label="Belego">
-      <a href="#how" class="hide-sm">How it works</a>
-      <a href="#support">Support</a>
-      <a href="#privacy">Privacy</a>
-    </nav>
+  <div class="wrap nav-inner">
+    <a class="brand" href="../"><img src="../assets/logo-dark.svg" alt="PIC Industries" width="96" height="30"><span class="sub">Belego</span></a>
+    <nav class="nav-links" aria-label="Main"><a href="#how" class="hide-sm">How it works</a><a href="#support">Support</a><a href="#privacy">Privacy</a></nav>
   </div>
+  <div class="progress" aria-hidden="true"></div>
 </header>
+<main id="main">
+<section class="wrap app-hero">
+  <div>
+    <div class="app-tag rv"><img src="../assets/images/belego/icon.png" alt="Belego app icon" width="40" height="40">Belego <small>Expense settlement on your Mac</small></div>
+    <h1 class="rv" style="--d:.08s">Shared costs,<br>sorted.</h1>
+    <p class="lead rv" style="--d:.16s">Everyone likes sharing expenses. Nobody likes doing the maths. Belego does it for you.</p>
+    <p class="sub rv" style="--d:.2s">Your transactions stay on your Mac. Shared groups sync end-to-end encrypted through your own iCloud.</p>
+    <div class="cta rv" style="--d:.26s"><a class="store" href="https://apps.apple.com/at/app/belego/id6788082222?mt=12"><small>Download on the</small><b>Mac App Store</b></a><a class="link" href="#how">How it works</a></div>
+    <div class="meta rv" style="--d:.32s"><span class="status">Free</span><span>macOS 13 or later</span><span>No account, no subscription, no tracking</span></div>
+  </div>
+  <div class="visual rig-area" data-tilt-area aria-hidden="true">
+    <div class="rig"><div class="mac"><div class="bar"><i></i><i></i><i></i><span>Belego — Shared flat</span></div><div class="body"><div class="side"><div class="on">Shared flat</div><div>Trip to Lisbon</div><div>Personal</div></div><div class="main"><h4>March · 4 transactions</h4><div class="row r0"><span>Groceries</span><span class="amt">€ 64.20</span><span class="who"><b class="av-a"></b><b class="av-b"></b></span></div><div class="row r1"><span>Internet</span><span class="amt">€ 39.90</span><span class="who"><b class="av-a"></b><b class="av-b"></b></span></div><div class="row r2"><span>Electricity</span><span class="amt">€ 72.00</span><span class="who"><b class="av-b"></b></span></div><div class="row r3"><span>Cleaning supplies</span><span class="amt">€ 18.60</span><span class="who"><b class="av-a"></b></span></div><div class="owe"><span>Who owes whom</span><strong>€ 42.50</strong></div></div></div></div></div>
+  </div>
+</section>
 
-<main>
-  <section class="hero center">
-    <div class="wrap narrow">
-      <div class="icon lg mac tilt float" data-tilt="12" style="margin:0 auto 28px"><img src="../assets/images/belego/icon.png" alt="Belego app icon"></div>
-      <span class="eyebrow">Expense settlement on your Mac</span>
-      <h1>Shared costs,<br>sorted.</h1>
-      <p class="lead">Everyone likes sharing expenses. Nobody likes doing the maths. Belego does it for you.</p>
-      <p class="muted" style="max-width:46ch;margin:0 auto">Your transactions stay on your Mac. Shared groups sync end-to-end encrypted through your own iCloud.</p>
-      <div class="btns">
-        <a class="badge" href="https://apps.apple.com/at/app/belego/id6788082222?mt=12"><small>Download on the</small><b>Mac App Store</b></a>
-        <a class="btn" href="#how">How it works</a>
-      </div>
-      <p class="muted" style="font-size:14px;margin-top:18px"><span class="free">Free</span> · macOS 13 or later · No account, no subscription, no tracking</p>
-    </div>
-  </section>
+<section class="wrap scrolly" id="how">
+  <div class="beats">
+    <div class="beat" data-i="0"><div class="wrapb"><span class="label">Step 01 · Import</span><h3>From bank statement…</h3><p>Import your bank statement as a CSV file.</p></div></div>
+    <div class="beat" data-i="1"><div class="wrapb"><span class="label">Step 02 · Split</span><h3>…to who owes whom…</h3><p>Mark entries for an invoice, or invite friends to a group and see who owes whom.</p></div></div>
+    <div class="beat" data-i="2"><div class="wrapb"><span class="label">Step 03 · Invoice</span><h3>…to a finished invoice.</h3><p>Get a finished A4 invoice with a payment QR code as a PDF with one click.</p></div></div>
+  </div>
+  <div class="media" aria-hidden="true">
+    <div class="mac bmock" data-state="0"><div class="bar"><i></i><i></i><i></i><span>Belego — Shared flat</span></div>
+      <div class="body"><div class="side"><div class="on">Shared flat</div><div>Trip to Lisbon</div><div>Personal</div></div>
+        <div class="main">
+          <div class="layer imp"><div class="drop">Import bank statement</div><div class="csv"><span>date;description;amount</span><span>03.03.;BILLA 1030 Wien;-64,20</span><span>05.03.;Internet Provider;-39,90</span><span>12.03.;Energy supplier;-72,00</span><span>18.03.;Drugstore;-18,60</span></div></div>
+          <div class="layer split"><h4>March · 4 transactions</h4><div class="row r0"><span>Groceries</span><span class="amt">€ 64.20</span><span class="who"><b class="av-a"></b><b class="av-b"></b></span></div><div class="row r1"><span>Internet</span><span class="amt">€ 39.90</span><span class="who"><b class="av-a"></b><b class="av-b"></b></span></div><div class="row r2"><span>Electricity</span><span class="amt">€ 72.00</span><span class="who"><b class="av-b"></b></span></div><div class="row r3"><span>Cleaning supplies</span><span class="amt">€ 18.60</span><span class="who"><b class="av-a"></b></span></div><div class="owe"><span>Who owes whom</span><strong>€ 42.50</strong></div></div>
+          <div class="layer invoice"><h5>Invoice</h5><div style="color:#777;margin-bottom:6px">Shared flat · March</div><div class="ln"><span>Groceries</span><span>32.10</span></div><div class="ln"><span>Internet</span><span>19.95</span></div><div class="ln"><span>Cleaning supplies</span><span>18.60</span></div><div class="tot"><span>Total</span><span>€ 42.50</span></div><div class="qr"></div></div>
+        </div></div></div>
+  </div>
+</section>
 
-  <section id="how">
-    <div class="wrap">
-      <div class="center">
-        <span class="eyebrow">How it works</span>
-        <h2>From bank statement to invoice.</h2>
-      </div>
-      <div class="grid grid-3" style="margin-top:40px">
-        <div class="glass card tilt">
-          <div class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 18v-6M9 15l3 3 3-3"/></svg></div>
-          <div class="step-no">STEP 1</div>
-          <h3>Import</h3>
-          <p class="muted">Import your bank statement as a CSV file.</p>
-        </div>
-        <div class="glass card tilt">
-          <div class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M3.5 6l1 1 2-2M3.5 12l1 1 2-2"/></svg></div>
-          <div class="step-no">STEP 2</div>
-          <h3>Split</h3>
-          <p class="muted">Mark entries for an invoice, or invite friends to a group and see who owes whom.</p>
-        </div>
-        <div class="glass card tilt">
-          <div class="tile-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></div>
-          <div class="step-no">STEP 3</div>
-          <h3>Invoice</h3>
-          <p class="muted">Get a finished A4 invoice with a payment QR code as a PDF with one click.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+<section class="wrap sec">
+  <div class="sec-head"><span class="label">Made for</span><h2 class="rv">Shared flats, couples and anyone splitting costs fairly.</h2><p class="rv" style="--d:.1s">No servers of ours, no accounts, nothing to subscribe to.</p></div>
+  <ol class="num-list two-col" style="font-size:17px">
+    <li>No account to create, no Belego servers.</li>
+    <li>Your transactions stay on your Mac, never uploaded.</li>
+    <li>Shared groups sync end-to-end encrypted through your own iCloud.</li>
+    <li>Join a group with a short invitation code.</li>
+    <li>No subscription, no ads, no tracking. Belego is free.</li>
+  </ol>
+</section>
 
-  <section>
-    <div class="wrap narrow">
-      <div class="glass strong card tilt" style="padding:40px 32px">
-        <span class="eyebrow">Made for</span>
-        <h2>Shared flats, couples and anyone splitting costs fairly.</h2>
-        <ul class="checks">
-          <li>No account to create, no Belego servers.</li>
-          <li>Your transactions stay on your Mac, never uploaded.</li>
-          <li>Shared groups sync end-to-end encrypted through your own iCloud.</li>
-          <li>Join a group with a short invitation code.</li>
-          <li>No subscription, no ads, no tracking. Belego is free.</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section id="support">
-    <div class="wrap narrow">
-      <span class="eyebrow">Support</span>
-      <h2>Support</h2>
-      <p class="lead" style="max-width:none">Questions, problems or ideas? Write to us at <a href="mailto:office.peachindustries@gmail.com?subject=Belego">office.peachindustries@gmail.com</a>.</p>
-      <div class="glass card">
-        <details><summary>Which Mac do I need?</summary><p>Any Mac with macOS 13 or later.</p></details>
+<section class="wrap sec" id="support">
+  <div class="sec-head"><span class="label">Support</span><h2>Questions?</h2><p>Write to us at <a href="mailto:office.peachindustries@gmail.com?subject=Belego">office.peachindustries@gmail.com</a>.</p></div>
+  <div class="faq narrow"><details><summary>Which Mac do I need?</summary><p>Any Mac with macOS 13 or later.</p></details>
         <details><summary>Does Belego cost anything?</summary><p>No. Belego is free, with no subscription.</p></details>
         <details><summary>Do I need an account?</summary><p>No. There are no Belego accounts and no Belego servers. Your transactions stay on your Mac. If you share a group, Belego uses your Apple ID and iCloud.</p></details>
         <details><summary>How do shared groups work?</summary><p>Create a group, then invite people with a code, a QR code, a link or by email. Everyone in the group can add what they paid, and Belego shows who owes whom. Belego uses Apple's iCloud (CloudKit) so everyone in the group sees the same expenses. Only the content of that group is shared, end-to-end encrypted. Your personal transactions are never shared. You need to be signed in to iCloud to use groups.</p></details>
         <details><summary>How do invitation codes work?</summary><p>People can join your group with a short code. Anyone who knows the code can join, so only share it with the right people. The code is deleted when you close access or stop sharing.</p></details>
-        <details><summary>Can I stop sharing a group?</summary><p>Yes. The group owner can stop sharing at any time, and members can leave a group. Groups you never share stay only on your Mac.</p></details>
-      </div>
-    </div>
-  </section>
+        <details><summary>Can I stop sharing a group?</summary><p>Yes. The group owner can stop sharing at any time, and members can leave a group. Groups you never share stay only on your Mac.</p></details></div>
+</section>
 
-  <section id="privacy" class="legal">
-    <span id="datenschutz"></span>
-    <div class="wrap narrow">
-      <span class="eyebrow">Legal</span>
-      <h2>Privacy Policy</h2>
-      <p class="muted">Last updated: December 2026</p>
-      <div class="glass card">
-        <h3 style="margin-top:0">No data collection by us</h3>
-        <p style="margin-bottom:0">We, the developer of Belego, do not collect, receive or have access to any of your personal data. There are no Belego servers and no user accounts.</p>
-      </div>
-      <div class="glass card" style="margin-top:20px">
-        <h3 style="margin-top:0">Your transactions stay on your Mac</h3>
-        <p>All data you enter or import (for example CSV files with account transactions), your invoices and your settings are processed and stored exclusively on your Mac. They are never uploaded – not even to iCloud.</p>
+<section class="wrap legal narrow" id="privacy">
+  <span id="datenschutz"></span>
+  <span class="label">Legal</span>
+  <h2>Privacy Policy</h2>
+  <p class="muted">Last updated: December 2026</p>
+  <div class="summary"><h3>No data collection by us</h3><p>We, the developer of Belego, do not collect, receive or have access to any of your personal data. There are no Belego servers and no user accounts.</p></div>
+  <div class="doc"><h3>Your transactions stay on your Mac</h3><p>All data you enter or import (for example CSV files with account transactions), your invoices and your settings are processed and stored exclusively on your Mac. They are never uploaded – not even to iCloud.</p>
 
         <h3>Shared groups (iCloud)</h3>
         <p>If you create a group and invite other people, Belego uses Apple's iCloud (CloudKit) so that everyone in the group sees the same expenses.</p>
@@ -134,26 +102,10 @@
         <p>You have the right to access, rectification, erasure, restriction of processing, data portability and objection, and the right to lodge a complaint with a data protection authority (in Austria: Datenschutzbehörde).</p>
 
         <h3>Contact</h3>
-        <p style="margin-bottom:0">If you have any questions about this privacy policy, contact us at <a href="mailto:office.peachindustries@gmail.com">office.peachindustries@gmail.com</a>.</p>
-      </div>
-    </div>
-  </section>
+        <p style="margin-bottom:0">If you have any questions about this privacy policy, contact us at <a href="mailto:office.peachindustries@gmail.com">office.peachindustries@gmail.com</a>.</p></div>
+</section>
 </main>
-
-<footer>
-  <div class="wrap">
-    <div class="foot glass">
-      <span>© 2026 Lorenz Hornykewycz · PIC Industries · Vienna, Austria</span>
-      <nav aria-label="Footer">
-        <a href="../">All apps</a>
-        <a href="#support">Support</a>
-        <a href="#privacy">Privacy</a>
-        <a href="../imprint/">Imprint</a>
-        <a href="mailto:office.peachindustries@gmail.com">office.peachindustries@gmail.com</a>
-      </nav>
-    </div>
-  </div>
-</footer>
-<script src="../assets/site.js"></script>
+<footer><div class="wrap"><div><span>© 2026 Lorenz Hornykewycz · PIC Industries · Vienna, Austria</span><nav aria-label="Footer"><a href="../">All apps</a><a href="#support">Support</a><a href="#privacy">Privacy</a><a href="../imprint/">Imprint</a><a href="mailto:office.peachindustries@gmail.com">office.peachindustries@gmail.com</a></nav></div></div></footer>
+<script src="../assets/pic.js"></script>
 </body>
 </html>
